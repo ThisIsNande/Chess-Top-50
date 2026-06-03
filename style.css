@@ -1,0 +1,249 @@
+/* Base Styles & CSS Variables */
+:root {
+    --navbar-height: 70px;
+    --container-max-width: 1200px;
+    --spacing-sm: 0.875rem;
+    --spacing-md: 1.25rem;
+    --spacing-lg: 2rem;
+    --color-green: #2e7d32;
+    --color-green-hover: #1b5e20;
+    --color-gray: #6c757d;
+    --color-gray-dark: #212529;
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+/* Smooth scrolling with navbar offset */
+html {
+    scroll-padding-top: 80px;
+    scroll-behavior: smooth;
+}
+
+/* Navbar Styles */
+.navbar {
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    box-shadow: var(--shadow-sm);
+    z-index: 1000;
+    transition: box-shadow 0.3s ease;
+}
+
+.navbar:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.nav-container {
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-green);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.nav-brand:hover {
+    color: var(--color-green-hover);
+}
+
+/* Hero Section - Renamed from .flex for clarity */
+.hero-section {
+    max-width: var(--container-max-width);
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+.hero-section h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--color-gray-dark);
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+}
+
+.hero-section p {
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--color-gray);
+    margin-bottom: 0;
+}
+
+.hero-section p a {
+    color: var(--color-green);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.hero-section p a:hover {
+    color: var(--color-green-hover);
+    text-decoration: underline;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.theme-btn {
+  background: transparent;
+  color: #3B6D11;
+  border: 2px solid #639922;
+  padding: 9px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.1s;
+}
+
+.theme-btn:hover {
+  background: #639922;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.theme-btn:active { transform: scale(0.97); }
+
+.theme-btn.active {
+  background: #3B6D11;
+  color: white;
+  border-color: #3B6D11;
+}
+
+/* Optional: active/selected state */
+.theme-btn.active {
+  background: #1b5e20;
+  border-color: #a5d6a7;
+}
+
+/* Table Container for Responsive Scrolling */
+.table-responsive-wrapper {
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+    padding: 0 2rem 2rem;
+}
+
+/* Enhanced Table Styles */
+.table {
+    width: 100%;
+    margin-bottom: 1rem;
+    background-color: white;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.table thead th {
+    position: sticky;
+    top: var(--navbar-height);
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+    padding: 1rem;
+    font-weight: 600;
+    z-index: 10;
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(46, 125, 50, 0.05);
+    cursor: pointer;
+}
+
+.table td {
+    padding: 0.875rem 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* Column-specific styling */
+.table td:first-child,
+.table th:first-child {
+    font-weight: 500;
+}
+
+.table td:last-child,
+.table th:last-child {
+    font-weight: 600;
+    color: var(--color-green);
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.875rem 1rem;
+    }
+    
+    .nav-brand {
+        font-size: 1.25rem;
+    }
+    
+    .hero-section {
+        margin: 1.5rem auto;
+        padding: 0 1rem;
+    }
+    
+    .hero-section h2 {
+        font-size: 1.5rem;
+    }
+    
+    .hero-section p {
+        font-size: 0.8125rem;
+    }
+    
+    .table-responsive-wrapper {
+        padding: 0 1rem 1.5rem;
+    }
+    
+    .table {
+        font-size: 0.8125rem;
+    }
+    
+    .table thead th,
+    .table td,
+    .table tfoot th {
+        padding: 0.625rem 0.75rem;
+    }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+    .hero-section h2 {
+        font-size: 1.25rem;
+    }
+    
+    .table {
+        font-size: 0.75rem;
+    }
+    
+    .table thead th,
+    .table td,
+    .table tfoot th {
+        padding: 0.5rem 0.5rem;
+    }
+}
+
+/* Loading State (optional - add when implementing live data) */
+.table-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+

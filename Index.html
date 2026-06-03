@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChessTop50.com</title>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">Chess Top 50</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero-section">
+            <h2> The World's Most Popular Chess Players</h2>
+            <p class="text-sm sm:text-base text-gray-600">Real-time ranking showing the names of chess players with the most points on,
+                <a class="text-primary" href="https://www.chess.com" class="nav-link">chess.com</a>
+            </p>    
+        </div>
+    </main>
+
+    
+    <div class="table-responsive-wrapper">
+            <div class="button-group">
+                <button class="theme-btn">Blitz</button>
+                <button class="theme-btn">Bullet</button>
+                <button class="theme-btn">Rapid</button>
+                <button class="theme-btn">Daily</button>
+                <button class="theme-btn">Daily960</button>
+                <button class="theme-btn">Puzzle Rush</button>
+                <button class="theme-btn">Puzzle Battle</button>
+                <button class="theme-btn">Lessons</button>
+            </div>
+         <table id="example" class="table table-striped">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>User</th>
+                <th>Country</th>
+                <th>Rating</th>
+                
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody> 
+        
+    </table>
+    </div>
+   
+</body>
+</html>
